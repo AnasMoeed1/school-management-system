@@ -1,5 +1,21 @@
-"# Learning Git" 
-I am learing git and github
-this is my first branch
-profie feature ##
-this is my ooooooooooooo
+# مشاريع بايثون - البرمجة كائنية التوجه (Python OOP Projects)
+
+يحتوي هذا المستودع على مشاريع تطبيقية بلغة بايثون تعتمد على البرمجة كائنية التوجه (OOP):
+
+## 1. نظام إدارة المدرسة (`school pro/school_management12`)
+تطبيق لإدارة بيانات المدرسة والطلاب والمعلمين والفصول الدراسية، ويشمل:
+- **`school_management12.py`**: إدارة الطلاب (`Student`) والمعلمين (`Teacher`) والفصول (`Classroom`) والمستويات والتخصصات (`IT`, `IS`, `CYS`, `CS`, `AI`, `GR`) مع دعم حفظ البيانات بصيغة JSON وعرض الجداول باستخدام `tabulate` وواجهة رسومية عبر `PySide6`.
+- **`tree.py`**: نافذة عرض شجرية (`MainWindow`) مبنية باستخدام `QTreeWidget` في `PySide6`.
+
+## 2. نظام إدارة شركة المقاولات والعقارات (`final2.py`)
+تطبيق لإدارة العقارات والمستخدمين والمعاملات العقارية (البيع والتأجير) عبر الكلاسات:
+- `Property`
+- `User`
+- `Transaction`
+- `ContractingCompany`
+
+## المتطلبات
+لتشغيل مشروع إدارة المدرسة قد تحتاج إلى تثبيت المكتبات التالية:
+```bash
+pip install PySide6 tabulate
+```
